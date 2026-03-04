@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: spring-jpa-demo
+  datasource:
+    url: jdbc:postgresql://localhost:5432/dvdrental
+    username: admin
+    password: password
+  jpa:
+    database: postgresql
+    show-sql: true
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate:
+        format_sql: true
+        use_sql_comments: true
+server:
+  port: 8081
