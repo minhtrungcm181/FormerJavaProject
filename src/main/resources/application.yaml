@@ -5,6 +5,19 @@ spring:
     url: jdbc:postgresql://localhost:5432/dvdrental
     username: admin
     password: password
+#  mail:
+#    port: 587
+#    host:
+#    password:
+#    username:
+#    default-encoding: UTF-8
+#    properties:
+#      mail:
+#        smtp:
+#          auth: true
+#          starttls:
+#            enable: true
+#            required: true
   jpa:
     database: postgresql
     show-sql: true
@@ -16,3 +29,7 @@ spring:
         use_sql_comments: true
 server:
   port: 8081
+
+logging:
+  level:
+    org.springframework.security: DEBUG
